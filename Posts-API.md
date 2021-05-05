@@ -6,6 +6,19 @@ Link of translated web page without the site url (i.e. blog.canada.ca|blogue.can
 ## `author`
 Optional. `meta name="dcterm.author"` and ``meta name="dcterm.creator"``
 
+## `breadcrumbs`
+
+An array of a title and a link. Set by default in posts to `Canada.ca > About Canada.ca  > Canada.ca blog`. Can be overriden in that format:
+
+```yaml
+breadcrumbs:
+ - title: [first page title]
+   link: [first absolute url of page]
+ - title: [second page title]
+ 	 link: [second absolute url of page]
+ - ...
+```
+
 ## `date`
 Date in ISO format of creation date of post
 
@@ -16,14 +29,14 @@ Date in ISO format of last modification date of post
 Will be used in `meta name="description"` and `meta name="dcterm.description"`. Can't be empty, if not present the site description will be used. Page descriptions are between 100 and 320 characters.
 
 ## `lang`
-Current language for the post. `en` and `fr` are the available options.
+Current language for the post. `en` and `fr` are the available options. Set by defaut to `fr` for all pages in the `fr/` folder and to `en` for all pages in the `en/` folder.
 
 ## `layout`
 Type of layout to use for the content. Available options:
 - core
 - default
 - fluid
-- post
+- post (set by default in the `_post` folder )
 - layout-home
 - layout-servermesssage
 - layout-splashpage
@@ -31,7 +44,7 @@ Type of layout to use for the content. Available options:
 - without-h1
 
 ## `pageclass`
-Allow to add a class to the body tag (i.e. `cnt-wdth-lmtd`)
+Allow to add a class to the body tag (set by default to `cnt-wdth-lmtd` in blog post)
 
 ## `pageType`
 To use when archived page are necessary.
