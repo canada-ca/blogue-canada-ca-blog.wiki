@@ -5,7 +5,7 @@ Rule of content workflow number 4: We need to be orderly hoarders. To do that, w
 3. Set up an account
 4. Download a Git desktop client
    1. [GitHub desktop client](https://desktop.github.com/)
-   2. [GitKraken](https://www.gitkraken.com/)
+   2. [GitKraken](https://www.gitkraken.com/) (if this option is chosen, Git doesn't need to be installed)
    3. [Visual Studio Code](https://code.visualstudio.com/)
    4. Etc.
 
