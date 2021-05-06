@@ -43,7 +43,7 @@ Date in ISO format of last modification date of post
 
 ### `lang`
 
-Current language for the post. `en` and `fr` are the available options. Set by defaut to `fr` for all pages in the `fr/` folder and to `en` for all pages in the `en/` folder.
+Current language for the post. `en` and `fr` are the available options. Set by default to `fr` for all pages in the `fr/` folder and to `en` for all pages in the `en/` folder.
 
 ### `layout`
 
