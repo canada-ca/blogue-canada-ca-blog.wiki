@@ -7,6 +7,7 @@
 - Send posts to MinDG for information
 - Send approved tweets to TBS Social Media Calendar and @DigitalCDN Calendar
 - French QA
+- Find appropriate thumbnails (640 x 296 @ preferably 326dpi)
 - Final QA
 - Publish
 - Put link in design system menu
