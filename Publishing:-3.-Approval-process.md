@@ -2,9 +2,9 @@
 - Files need to pass HTML validation
 - For French content `&amp;nbsp;` are required before colons, closing quotation mark, the percentage mark, currency symbols. Also, the non-breaking space is required **after** the opening quotation mark.
 - On pages and research summary the breadcrumbs has to be put manually in the front matter
-- Images should not be wider than 720px and the class `thumbnail` should be on all media files
-  - They should be wrap in a `figure` tag
+- Images should not be wider than 720px and a tag `figure` with the class `gc-complex-img` should wrap all media files
   - Make sure that sources are cited for images
+  - A long description is put in a `details/summary` tag inside the `figcaption` of the `figure`
 - Thumbnails for post should always be 640px x 296px for consistency at the highest resolution possible (326dpi max).
 - Make sure the `altLangPage` attribute is present
 - Remove use of excessive white space. HTML should be indented properly.
