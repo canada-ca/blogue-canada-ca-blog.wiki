@@ -70,3 +70,25 @@ To use when archived page are necessary.
 ### `subject`
 
 Comma-separated list of topics to fill `meta name="dcterms.subject"` tag
+
+## Images elements
+
+### `components/gc-simple-img.html`
+
+
+```
+{% include components/gc-simple-img.html
+	 alt=""
+	 file=""
+%}
+```
+### `components/gc-complex-img.html`
+```
+{% include components/gc-complex-img.html
+	 alt="A long description can be found after the image."
+	 file=""
+	 caption=""
+	 summary=""
+	 content=""
+%}
+```
