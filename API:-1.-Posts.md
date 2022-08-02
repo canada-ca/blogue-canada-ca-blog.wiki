@@ -72,23 +72,27 @@ To use when archived page are necessary.
 Comma-separated list of topics to fill `meta name="dcterms.subject"` tag
 
 ## Images elements
+Images are following a structured data approach and require 2 mandatory settings (alternative text and the image file name with its extension). 
+
+For complex images the long description could a 1. simple caption, 2. a more elaborate content that would be placed in an expand/collapse pattern or 3. both. We recommend option 2 as much as possible where you provide a short (65 characters) plain text for the summary field and the content part can accept rich content in HTML.
 
 ### `components/gc-simple-img.html`
 
-
 ```
 {% include components/gc-simple-img.html
-	 alt=""
-	 file=""
+     alt=""
+     file=""
 %}
 ```
+
 ### `components/gc-complex-img.html`
+
 ```
 {% include components/gc-complex-img.html
-	 alt="A long description can be found after the image."
-	 file=""
-	 caption=""
-	 summary=""
-	 content=""
+     alt="A long description can be found after the image."
+     file=""
+     caption=""
+     summary=""
+     content=""
 %}
 ```
